@@ -2,8 +2,6 @@
 
 A two-screen Flutter app that calculates Body Mass Index from height and weight, then shows the result with a category.
 
-> Course project: I built this while working through The App Brewery's Flutter course, starting from their BMI Calculator starter project.
-
 ## Features
 
 - Height slider from 100 to 216 cm
@@ -41,4 +39,8 @@ flutter run
 - Add unit tests for the category boundaries
 - Add pounds and inches
 
-This app is a learning project and does not give medical advice.
+This app does not give medical advice.
+
+## Credits
+
+Built on the BMI Calculator starter files from [The App Brewery](https://www.appbrewery.com).
